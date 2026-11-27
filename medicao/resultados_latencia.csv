@@ -1,0 +1,17 @@
+num_medida,sensor_atuador,tempo_ida_e_volta_ms,estimado_um_sentido_ms
+1,Frequência cardíaca (sensor),295.0,147.5
+2,Frequência cardíaca (sensor),467.0,233.5
+3,Frequência cardíaca (sensor),288.0,144.0
+4,Frequência cardíaca (sensor),325.0,162.5
+1,Temperatura DS18B20 (sensor),513.0,256.5
+2,Temperatura DS18B20 (sensor),445.0,222.5
+3,Temperatura DS18B20 (sensor),486.0,243.0
+4,Temperatura DS18B20 (sensor),491.0,245.5
+1,LED (atuador),543.1,271.5
+2,LED (atuador),550.3,275.2
+3,LED (atuador),596.3,298.2
+4,LED (atuador),689.1,344.5
+1,Buzzer (atuador),554.4,277.2
+2,Buzzer (atuador),751.4,375.7
+3,Buzzer (atuador),555.5,277.7
+4,Buzzer (atuador),600.9,300.5

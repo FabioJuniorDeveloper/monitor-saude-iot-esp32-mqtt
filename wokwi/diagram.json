@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "author": "Fabio da Silva Pereira Junior",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 40, "left": -190, "attrs": {} },
+    { "type": "wokwi-ds18b20", "id": "ds1", "top": 215, "left": 190, "attrs": { "temperature": "36.5" } },
+    { "type": "wokwi-resistor", "id": "rpu", "top": 150, "left": 150, "attrs": { "value": "4700" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -20, "left": 200, "attrs": { "volume": "0.1" } },
+    { "type": "wokwi-led", "id": "led1", "top": 100, "left": 270, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "rled", "top": 100, "left": 190, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp:3V3", "pot1:VCC", "red", [] ],
+    [ "esp:GND.1", "pot1:GND", "black", [] ],
+    [ "esp:34", "pot1:SIG", "orange", [] ],
+
+    [ "esp:3V3", "ds1:VCC", "red", [] ],
+    [ "esp:GND.3", "ds1:GND", "black", [] ],
+    [ "esp:4", "ds1:DQ", "green", [] ],
+    [ "esp:3V3", "rpu:1", "red", [] ],
+    [ "rpu:2", "ds1:DQ", "green", [] ],
+
+    [ "esp:23", "bz1:2", "purple", [] ],
+    [ "esp:GND.2", "bz1:1", "black", [] ],
+
+    [ "esp:19", "rled:1", "magenta", [] ],
+    [ "rled:2", "led1:A", "magenta", [] ],
+    [ "led1:C", "esp:GND.3", "black", [] ]
+  ],
+  "dependencies": {}
+}
