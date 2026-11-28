@@ -41,13 +41,13 @@ const char* T_ACK_LED  = BASE "/ack/led";
 const char* T_ACK_BUZ  = BASE "/ack/buzzer";
 const char* T_METRICAS = BASE "/metricas";
 
-// Pinos (conforme a Tabela 2 do artigo)
+// Pinos (conforme a tabela de ligações do artigo
 const int PIN_DS18B20 = 4;    // 1-Wire (com pull-up de 4,7 kOhm para 3V3)
 const int PIN_POT     = 34;   // entrada analógica (ADC1) - emula o MAX30102
 const int PIN_BUZZER  = 23;
 const int PIN_LED     = 19;   // LED com resistor de 220 Ohm em série
 
-// Limiares de alerta (valores ilustrativos - Tabela 3 do artigo)
+// Limiares de alerta (valores ilustrativos - tabela de limiares do artigo)
 const int   BPM_MIN  = 50;
 const int   BPM_MAX  = 120;
 const float TEMP_MAX = 38.0;
